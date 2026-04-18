@@ -1,1 +1,2 @@
-# Demo2
+# streamlit-demo
+A demo repository for streamlit deployment
